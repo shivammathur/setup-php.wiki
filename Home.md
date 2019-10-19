@@ -159,21 +159,21 @@ Examples for setting up this GitHub Action with different PHP Frameworks/Package
 
 |Framework/Package|Runs on|Workflow|
 |--- |--- |--- |
-|CodeIgniter|`macOS`, `ubuntu` and `windows`|[codeigniter.yml](./examples/codeigniter.yml "GitHub Action for CodeIgniter")|
-|Laravel with `MySQL` and `Redis`|`ubuntu`|[laravel-mysql.yml](./examples/laravel-mysql.yml "GitHub Action for Laravel with MySQL and Redis")|
-|Laravel with `PostgreSQL` and `Redis`|`ubuntu`|[laravel-postgres.yml](./examples/laravel-postgres.yml "GitHub Action for Laravel with PostgreSQL and Redis")|
-|Laravel without services|`macOS`, `ubuntu` and `windows`|[laravel.yml](./examples/laravel.yml "GitHub Action for Laravel without services")|
-|Lumen with `MySQL` and `Redis`|`ubuntu`|[lumen-mysql.yml](./examples/lumen-mysql.yml "GitHub Action for Lumen with MySQL and Redis")|
-|Lumen with `PostgreSQL` and `Redis`|`ubuntu`|[lumen-postgres.yml](./examples/lumen-postgres.yml "GitHub Action for Lumen with PostgreSQL and Redis")|
-|Lumen without services|`macOS`, `ubuntu` and `windows`|[lumen.yml](./examples/lumen.yml "GitHub Action for Lumen without services")|
-|Phalcon with `MySQL`|`ubuntu`|[phalcon-mysql.yml](./examples/phalcon-mysql.yml "GitHub Action for Phalcon with MySQL")|
-|Phalcon with `PostgreSQL`|`ubuntu`|[phalcon-postgres.yml](./examples/phalcon-postgres.yml "GitHub Action for Phalcon with PostgreSQL")|
-|Slim Framework|`macOS`, `ubuntu` and `windows`|[slim-framework.yml](./examples/slim-framework.yml "GitHub Action for Slim Framework")|
-|Symfony with `MySQL`|`ubuntu`|[symfony-mysql.yml](./examples/symfony-mysql.yml "GitHub Action for Symfony with MySQL")|
-|Symfony with `PostgreSQL`|`ubuntu`|[symfony-postgres.yml](./examples/symfony-postgres.yml "GitHub Action for Symfony with PostgreSQL")|
-|Yii2 Starter Kit with `MySQL`|`ubuntu`|[yii2-mysql.yml](./examples/yii2-mysql.yml "GitHub Action for Yii2 Starter Kit with MySQL")|
-|Yii2 Starter Kit with `PostgreSQL`|`ubuntu`|[yii2-postgres.yml](./examples/yii2-postgres.yml "GitHub Action for Yii2 Starter Kit with PostgreSQL")|
-|Zend Framework|`macOS`, `ubuntu` and `windows`|[zend-framework.yml](./examples/zend-framework.yml "GitHub Action for Zend Framework")|
+|CodeIgniter|`macOS`, `ubuntu` and `windows`|[codeigniter.yml](https://github.com/shivammathur/setup-php/blob/master/examples/codeigniter.yml "GitHub Action for CodeIgniter")|
+|Laravel with `MySQL` and `Redis`|`ubuntu`|[laravel-mysql.yml](https://github.com/shivammathur/setup-php/blob/master/examples/laravel-mysql.yml "GitHub Action for Laravel with MySQL and Redis")|
+|Laravel with `PostgreSQL` and `Redis`|`ubuntu`|[laravel-postgres.yml](https://github.com/shivammathur/setup-php/blob/master/examples/laravel-postgres.yml "GitHub Action for Laravel with PostgreSQL and Redis")|
+|Laravel without services|`macOS`, `ubuntu` and `windows`|[laravel.yml](https://github.com/shivammathur/setup-php/blob/master/examples/laravel.yml "GitHub Action for Laravel without services")|
+|Lumen with `MySQL` and `Redis`|`ubuntu`|[lumen-mysql.yml](https://github.com/shivammathur/setup-php/blob/master/examples/lumen-mysql.yml "GitHub Action for Lumen with MySQL and Redis")|
+|Lumen with `PostgreSQL` and `Redis`|`ubuntu`|[lumen-postgres.yml](https://github.com/shivammathur/setup-php/blob/master/examples/lumen-postgres.yml "GitHub Action for Lumen with PostgreSQL and Redis")|
+|Lumen without services|`macOS`, `ubuntu` and `windows`|[lumen.yml](https://github.com/shivammathur/setup-php/blob/master/examples/lumen.yml "GitHub Action for Lumen without services")|
+|Phalcon with `MySQL`|`ubuntu`|[phalcon-mysql.yml](https://github.com/shivammathur/setup-php/blob/master/examples/phalcon-mysql.yml "GitHub Action for Phalcon with MySQL")|
+|Phalcon with `PostgreSQL`|`ubuntu`|[phalcon-postgres.yml](https://github.com/shivammathur/setup-php/blob/master/examples/phalcon-postgres.yml "GitHub Action for Phalcon with PostgreSQL")|
+|Slim Framework|`macOS`, `ubuntu` and `windows`|[slim-framework.yml](https://github.com/shivammathur/setup-php/blob/master/examples/slim-framework.yml "GitHub Action for Slim Framework")|
+|Symfony with `MySQL`|`ubuntu`|[symfony-mysql.yml](https://github.com/shivammathur/setup-php/blob/master/examples/symfony-mysql.yml "GitHub Action for Symfony with MySQL")|
+|Symfony with `PostgreSQL`|`ubuntu`|[symfony-postgres.yml](https://github.com/shivammathur/setup-php/blob/master/examples/symfony-postgres.yml "GitHub Action for Symfony with PostgreSQL")|
+|Yii2 Starter Kit with `MySQL`|`ubuntu`|[yii2-mysql.yml](https://github.com/shivammathur/setup-php/blob/master/examples/yii2-mysql.yml "GitHub Action for Yii2 Starter Kit with MySQL")|
+|Yii2 Starter Kit with `PostgreSQL`|`ubuntu`|[yii2-postgres.yml](https://github.com/shivammathur/setup-php/blob/master/examples/yii2-postgres.yml "GitHub Action for Yii2 Starter Kit with PostgreSQL")|
+|Zend Framework|`macOS`, `ubuntu` and `windows`|[zend-framework.yml](https://github.com/shivammathur/setup-php/blob/master/examples/zend-framework.yml "GitHub Action for Zend Framework")|
 
 ## :scroll: License
 
@@ -181,7 +181,7 @@ The scripts and documentation in this project are released under the [MIT Licens
 
 ## :+1: Contributions
 
-Contributions are welcome! See [Contributor's Guide](.github/CONTRIBUTING.md "shivammathur/setup-php contribution guide").
+Contributions are welcome! See [Contributor's Guide](https://github.com/shivammathur/setup-php/blob/master/.github/CONTRIBUTING.md "shivammathur/setup-php contribution guide").
 
 ## :sparkling_heart: Support this project
 
