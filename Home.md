@@ -5,6 +5,5 @@
 </p>
 
 <h1 align="center">Setup PHP in GitHub Actions</h1>
-<p align="center">
-    Go to [README](https://github.com/shivammathur/setup-php/blob/master/README.md)
-</p>
+
+Go to [README](https://github.com/shivammathur/setup-php/blob/master/README.md)
