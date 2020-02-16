@@ -1,5 +1,3 @@
-# Migrate to `v2`
-
 If you are using `v1` or the `master` branch, migrating to `v2` will require the following changes
 ## Breaking changes
 - Rename `extension-csv` input to `extensions`
