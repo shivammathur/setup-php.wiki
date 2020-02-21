@@ -1,8 +1,8 @@
-If you are using `v1` or the `master` branch, migrating to `v2` will require the following changes
+If you are using `v1` or the `master` branch, switching to `v2` will require the following changes
 ## Breaking changes
-- Rename `extension-csv` input to `extensions`
-- Rename `ini-values-csv` input to `ini-values`
-- Remove `pecl` inputs and add a tools input with `pecl` in it.
+- If you are using `extension-csv` input, rename it to `extensions`
+- If you are using `ini-values-csv` input, rename it to `ini-values`
+- If you are using `pecl` input, remove it and add a tools input with `pecl` in it.
 
 ```diff
 -  uses: shivammathur/setup-php@v1
