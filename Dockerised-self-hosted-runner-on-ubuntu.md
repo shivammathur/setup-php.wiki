@@ -1,6 +1,6 @@
 ## Dockerfile
 
-You can use this dockerfile to setup a self hosted runner for GitHub Actions on ubuntu
+You can use this dockerfile to setup a self hosted runner for GitHub Actions on ubuntu.
 
 ```Dockerfile
 FROM shivammathur/node:bionic-slim
@@ -28,7 +28,7 @@ RUN sudo curl -o runner.tar.gz -sSL https://github.com/actions/runner/releases/d
 CMD [ "bash", "-c", "./config.sh --url ${RUNNER_URL} --token ${RUNNER_TOKEN}; ./run.sh; sleep infinity"]
 ```
 
-## Build and launch
+## Build and Launch
 
 In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command and `RUNNER_URL` and `RUNNER_TOKEN` from the config command.
 
