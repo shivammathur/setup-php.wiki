@@ -4,7 +4,7 @@ Before you execute the `run` command of your self hosted runner, make sure the f
 
 - `Ubuntu 18.04 (bionic)` and `Ubuntu 16.04 (xenial)` are supported.
 - The action needs `sudo`, so make sure that is installed.
-```
+```bash
 apt-get update
 apt-get install sudo
 ```
