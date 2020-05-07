@@ -3,14 +3,16 @@ Before you execute the `run` command of your self hosted runner, make sure the f
 ## Linux
 
 - `Ubuntu 18.04 (bionic)` and `Ubuntu 16.04 (xenial)` are supported.
+- If using docker you can use [shivammathur/node](https://github.com/shivammathur/node-docker) docker images as host.
 - The action needs `sudo`, so make sure that is installed.
+
 ```bash
 apt-get update
 apt-get install sudo
 ```
 - The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each run.
 
-``` bash
+```bash
 # Add user X to the sudo group and enable password-less sudo for all sudoers.
 usermod -a -G sudo X
 echo "%sudo ALL = (ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers
