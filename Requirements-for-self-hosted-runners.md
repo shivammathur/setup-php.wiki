@@ -1,4 +1,4 @@
-Before you execute the `run` command of your self hosted runner, make sure the following requirements are met on your host system.
+Before you setup your self-hosted runner, make sure the following requirements are met on your host system.
 
 ## Linux
 
