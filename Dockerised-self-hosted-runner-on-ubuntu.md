@@ -30,7 +30,7 @@ CMD [ "bash", "-c", "./config.sh --url ${RUNNER_URL} --token ${RUNNER_TOKEN}; ./
 
 ## Build and Launch
 
-In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command and `RUNNER_URL` and `RUNNER_TOKEN` from the config command.
+In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command and `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in commands below before executing.
 
 ```bash
 docker build -t selfhosted:0.0.1 . --build-arg RUNNER_VERSION 1.2.3 --build-arg RUNNER_URL https://github.com/foo/bar --build-arg RUNNER_TOKEN ABCDEFGHIJKLNMOPQRSTUVWXYZABC
