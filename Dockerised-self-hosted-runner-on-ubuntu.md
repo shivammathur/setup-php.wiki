@@ -28,11 +28,18 @@ RUN sudo curl -o runner.tar.gz -sSL https://github.com/actions/runner/releases/d
 CMD [ "bash", "-c", "./config.sh --url ${RUNNER_URL} --token ${RUNNER_TOKEN}; ./run.sh; sleep infinity"]
 ```
 
-## Build and Launch
+## Build
 
-In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command and `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in commands below before executing.
+Place the above `Dockerfile` in a directory and build an image.
 
 ```bash
 docker build -t selfhosted:0.0.1 .
+```
+
+## Run
+
+In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command and `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in the command below before executing.
+
+```bash
 docker run -it selfhosted:0.0.1 --env RUNNER_VERSION 1.2.3 --env RUNNER_URL https://github.com/foo/bar --env RUNNER_TOKEN ABCDEFGHIJKLNMOPQRSTUVWXYZABC
 ```
