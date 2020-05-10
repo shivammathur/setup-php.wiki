@@ -31,15 +31,16 @@ CMD [ "bash", "-c", "./config.sh --url ${RUNNER_URL} --token ${RUNNER_TOKEN}; ./
 ## Build
 
 Place the above `Dockerfile` in a directory and build an image.
+In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command. Replace the values in the command below before executing.
 
 ```bash
-docker build -t selfhosted:0.0.1 .
+docker build -t selfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
 ```
 
 ## Run
 
-In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command and `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in the command below before executing.
+In the runner installation instructions you can find the `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in the command below before executing.
 
 ```bash
-docker run -it selfhosted:0.0.1 --env RUNNER_VERSION 1.2.3 --env RUNNER_URL https://github.com/foo/bar --env RUNNER_TOKEN ABCDEFGHIJKLNMOPQRSTUVWXYZABC
+docker run -it -e RUNNER_URL=https://github.com/foo/bar -e RUNNER_TOKEN=ABCDEFGHIJKLNMOPQRSTUVWXYZABC selfhosted:0.1
 ```
