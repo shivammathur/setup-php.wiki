@@ -1,16 +1,19 @@
-Before you setup your self-hosted runner, make sure the following requirements are met on your host system.
+_**Note:** This guide is for using self hosted runner without docker. To setup a docker container with a self hosted runner follow this [guide](https://github.com/shivammathur/setup-php/wiki/Dockerised-self-hosted-runner-on-ubuntu)._
+
+---
+
+To setup a self-hosted runner, make sure the following requirements are met on your system.
 
 ## Linux
 
 - `Ubuntu 18.04 (bionic)` and `Ubuntu 16.04 (xenial)` are supported.
-- If using docker you can use [shivammathur/node](https://github.com/shivammathur/node-docker) docker images as host.
 - The action needs `sudo`, so make sure that is installed.
 
 ```bash
 apt-get update
 apt-get install sudo
 ```
-- The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each run.
+- The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each workflow run.
 
 ```bash
 # Add user X to the sudo group and enable password-less sudo for all sudoers.
@@ -35,8 +38,8 @@ Invoke-Expression "& { $(Invoke-RestMethod 'https://aka.ms/install-powershell.ps
 
 ## MacOS
 
-- `macOS X Catalina 10.15` is supported.
-- The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each run.
+- `MacOS X Catalina 10.15` is supported.
+- The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each workflow run.
 
 ``` bash
 # Enable password-less sudo
