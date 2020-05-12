@@ -1,6 +1,6 @@
 ## Dockerfile
 
-You can use this dockerfile to setup a self hosted runner for GitHub Actions on ubuntu.
+You can use this `Dockerfile` to setup a self hosted runner for GitHub Actions on `ubuntu`.
 
 ```Dockerfile
 FROM shivammathur/node:bionic-slim
@@ -34,7 +34,7 @@ Place the above `Dockerfile` in a directory and build an image.
 In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command. Replace the values in the command below before executing.
 
 ```bash
-docker build -t selfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
+docker build -t linuxselfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
 ```
 
 ## Run
@@ -42,5 +42,5 @@ docker build -t selfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
 In the runner installation instructions you can find the `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in the command below before executing.
 
 ```bash
-docker run -it -e RUNNER_URL=https://github.com/foo/bar -e RUNNER_TOKEN=ABCDEFGHIJKLNMOPQRSTUVWXYZABC selfhosted:0.1
+docker run -it -e RUNNER_URL=https://github.com/foo/bar -e RUNNER_TOKEN=ABCDEFGHIJKLNMOPQRSTUVWXYZABC linuxselfhosted:0.1
 ```
