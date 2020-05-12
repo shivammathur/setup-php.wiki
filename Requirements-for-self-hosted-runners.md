@@ -2,7 +2,7 @@ _**Note:** This guide is for using self hosted runner without docker. To setup a
 
 ---
 
-To setup a self-hosted runner, make sure the following requirements are met on your system.
+To setup a self-hosted runner for setup-php, make sure the following requirements are met on your system.
 
 ## Linux
 
@@ -25,9 +25,9 @@ echo "%sudo ALL = (ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
 
 - `Windows 7` and above are supported.
 - The runner needs a user account which has Administrative privileges.
-```Batch
-:: In cmd type this and check that it lists Administrators in Local Group Memberships
-net user "%username%" | findstr "Local Group Memberships"
+```pwsh
+# Check that it lists Administrators in Local Group Memberships
+net user $env:USERNAME | findstr "Local Group Memberships"
 ```
 - `Powershell Core 6.0` or newer needs to be installed and added to `PATH` environment variable.
 
