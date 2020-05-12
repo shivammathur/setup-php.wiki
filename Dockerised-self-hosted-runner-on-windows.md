@@ -21,7 +21,7 @@ CMD [ "pwsh", "-c", "./config.cmd --url $env:RUNNER_URL --token $env:RUNNER_TOKE
 Place the above `Dockerfile` in a directory and build an image.
 In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command. Replace the values in the command below before executing.
 
-```bash
+```cmd
 docker build -t winselfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
 ```
 
@@ -29,6 +29,6 @@ docker build -t winselfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
 
 In the runner installation instructions you can find the `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in the command below before executing.
 
-```bash
+```cmd
 docker run -it -e RUNNER_URL=https://github.com/foo/bar -e RUNNER_TOKEN=ABCDEFGHIJKLNMOPQRSTUVWXYZABC winselfhosted:0.1
 ```
