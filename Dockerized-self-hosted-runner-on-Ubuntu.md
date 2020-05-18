@@ -11,7 +11,7 @@ ARG RUNNER_VERSION=ver
 ARG RUNNER_URL=https://github.com/foo/bar
 ARG RUNNER_TOKEN=tkn
 
-RUN set -ex && apt-get update && apt-get install -y ca-certificates curl sudo --no-install-recommends
+RUN set -ex && apt-get update && apt-get install -y ca-certificates curl iputils-ping sudo --no-install-recommends
 
 RUN adduser --disabled-password --gecos '' runner \
   && usermod -aG sudo runner \
