@@ -1,11 +1,11 @@
 ## Dockerfile
 
-You can use this `Dockerfile` to setup a self hosted runner for GitHub Actions on `ubuntu`.
+You can use this `Dockerfile` to setup a self hosted runner for GitHub Actions on `Ubuntu`.
 
 ```Dockerfile
-FROM shivammathur/node:bionic-slim
-# ubuntu:bionic and ubuntu:xenial would also work
-# shivammathur/node:bionic-slim is optimised for setup-php
+FROM shivammathur/node:focal-slim
+# ubuntu:focal, ubuntu:bionic and ubuntu:xenial would also work
+# shivammathur/node docker images are optimised for setup-php
 
 ARG RUNNER_VERSION=ver
 ARG RUNNER_URL=https://github.com/foo/bar
