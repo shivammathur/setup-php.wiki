@@ -11,7 +11,7 @@ ARG RUNNER_VERSION=ver
 ARG RUNNER_URL=https://github.com/foo/bar
 ARG RUNNER_TOKEN=tkn
 
-RUN set -ex && apt-get update && apt-get install -y ca-certificates curl iputils-ping sudo --no-install-recommends
+RUN set -ex && apt-get update && apt-get install -y ca-certificates curl gnupg iputils-ping libicu-dev sudo --no-install-recommends
 
 RUN adduser --disabled-password --gecos '' runner \
   && usermod -aG sudo runner \
@@ -23,7 +23,7 @@ WORKDIR /home/runner
 
 RUN sudo curl -o runner.tar.gz -sSL https://github.com/actions/runner/releases/download/v${RUNNER_VERSION}/actions-runner-linux-x64-${RUNNER_VERSION}.tar.gz \
   && sudo tar xf runner.tar.gz \
-  && sudo bash ./bin/installdependencies.sh
+  && sudo bash ./bin/installdependencies.sh || true
 
 CMD [ "bash", "-c", "./config.sh --url ${RUNNER_URL} --token ${RUNNER_TOKEN}; ./run.sh; sleep infinity"]
 ```
