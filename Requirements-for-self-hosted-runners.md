@@ -24,8 +24,7 @@ If your workflow uses [services](https://help.github.com/en/actions/reference/wo
 
 ```bash
 curl https://get.docker.com | sh
-sudo usermod -aG docker $USER
-sudo chmod o+rw,g+rw /var/run/docker.sock
+sudo chmod o+rw /var/run/docker.sock
 ```
 
 ## Windows
