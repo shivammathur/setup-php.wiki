@@ -26,7 +26,7 @@ echo "%sudo ALL = (ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
 curl https://get.docker.com | sh
 sudo chmod o+rw /var/run/docker.sock
 ```
-- If you are using `WSL` for setting up the runner, check the `wsl` version of your distro using `wsl -l -v`.  
+- If you are using `WSL`, check the `wsl` version of your distro using `wsl -l -v`.  
 Connect your Windows docker service to a `WSL 1` distro using this [guide](https://github.com/jstarks/npiperelay#installation "Guide to setup docker on WSL 1"), for `WSL 2` distro follow this [guide](https://docs.docker.com/docker-for-windows/wsl/#install "Guide to setup docker on wsl 2").
 
 
