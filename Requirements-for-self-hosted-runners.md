@@ -20,8 +20,9 @@ apt-get install sudo
 usermod -a -G sudo X
 echo "%sudo ALL = (ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
 ```
-If your workflow uses [services](https://help.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idservices) then make sure docker is installed.
-```
+If your workflow uses [services](https://help.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idservices), then make sure docker is installed.
+
+```bash
 curl https://get.docker.com | sh
 sudo usermod -aG docker $USER
 sudo chmod o+rw,g+rw /var/run/docker.sock
