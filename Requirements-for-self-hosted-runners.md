@@ -6,7 +6,7 @@ To setup a self-hosted runner for setup-php, make sure the following requirement
 
 ## Linux
 
-- `Ubuntu 18.04 (bionic)` and `Ubuntu 16.04 (xenial)` are supported.
+- `Ubuntu 20.04 (focal)`, `Ubuntu 18.04 (bionic)` and `Ubuntu 16.04 (xenial)` are supported.
 - The action needs `sudo`, so make sure that is installed.
 
 ```bash
@@ -19,6 +19,12 @@ apt-get install sudo
 # Add user X to the sudo group and enable password-less sudo for all sudoers.
 usermod -a -G sudo X
 echo "%sudo ALL = (ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
+```
+If your workflow uses [services](https://help.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idservices) then make sure docker is installed.
+```
+curl https://get.docker.com | sh
+sudo usermod -aG docker $USER
+sudo chmod o+rw,g+rw /var/run/docker.sock
 ```
 
 ## Windows
