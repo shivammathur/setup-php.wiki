@@ -7,13 +7,13 @@ If you are using `v1` or the `master` branch, switching to `v2` will require the
 ```diff
 -  uses: shivammathur/setup-php@v1
    with:
-    php-version: '7.4'
+     php-version: '7.4'
 -    extension-csv: xml, pcov
 -    ini-values-csv: post_max_size=256M
 -    pecl: true
 +  uses: shivammathur/setup-php@v2
    with:
-    php-version: '7.4'
+     php-version: '7.4'
 +    extensions: xml, pcov
 +    ini-values: post_max_size=256M
 +    tools: pecl
