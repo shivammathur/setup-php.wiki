@@ -1,4 +1,4 @@
-If you are using `v1` or the `master` branch, switching to `v2` will require the following changes
+If you are using `v1`, switching to `v2` will require the following changes
 ## Breaking changes
 - If you are using `extension-csv` input, rename it to `extensions`
 - If you are using `ini-values-csv` input, rename it to `ini-values`
