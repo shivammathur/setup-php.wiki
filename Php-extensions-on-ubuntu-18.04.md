@@ -283,7 +283,6 @@ Zend OPcache
 [PHP Modules]
 amqp
 apcu
-ast
 calendar
 Core
 ctype
