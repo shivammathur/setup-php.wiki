@@ -120,6 +120,7 @@ standard
 sysvmsg
 sysvsem
 sysvshm
+tidy
 tokenizer
 wddx
 xdebug
@@ -194,6 +195,7 @@ standard
 sysvmsg
 sysvsem
 sysvshm
+tidy
 tokenizer
 wddx
 xdebug

@@ -55,6 +55,7 @@ SPL
 SQLite
 sqlite3
 standard
+tidy
 tokenizer
 twig
 xml
@@ -204,6 +205,7 @@ sockets
 SPL
 sqlite3
 standard
+tidy
 tokenizer
 twig
 xml
