@@ -1,4 +1,3 @@
-# PHP Extensions on ubuntu-18.04
 These are extensions which are loaded by default on the following PHP versions. More extensions which are available as packages and available on pecl are supported by setup-php. Refer to [php extension support](https://github.com/shivammathur/setup-php#heavy_plus_sign-php-extension-support) for more details.
 ## PHP 5.3
 
