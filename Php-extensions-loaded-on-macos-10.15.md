@@ -1,28 +1,40 @@
-# PHP Extensions on ubuntu-18.04
+# PHP Extensions on macos-10.15
+These are extensions which are loaded by default on the following PHP versions. More extensions which are available as packages and available on pecl are supported by setup-php. Refer to [php extension support](https://github.com/shivammathur/setup-php#heavy_plus_sign-php-extension-support) for more details.
 ## PHP 5.3
 
 ```
 [PHP Modules]
+amf
+amqp
+apc
+apcu
 bcmath
 bz2
 Core
 ctype
 curl
 date
+dbase
 dom
+enchant
 ereg
 exif
 fileinfo
 filter
-ftp
 gd
+gearman
+gmp
 hash
-iconv
+igbinary
+imap
 intl
 json
 libxml
 mbstring
-mcrypt
+memcache
+memcached
+mhash
+mongo
 mysql
 mysqli
 mysqlnd
@@ -33,11 +45,10 @@ PDO
 pdo_mysql
 pdo_sqlite
 Phar
-posix
 readline
+redis
 Reflection
 session
-shmop
 SimpleXML
 soap
 sockets
@@ -45,21 +56,21 @@ SPL
 SQLite
 sqlite3
 standard
-sysvsem
-sysvshm
 tidy
 tokenizer
-xdebug
+twig
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
+xslcache
+Zend OPcache
 zip
 zlib
 
 [Zend Modules]
-Xdebug
+Zend OPcache
 
 ```
 
@@ -67,73 +78,74 @@ Xdebug
 
 ```
 [PHP Modules]
+amf
+amqp
 apc
 apcu
 bcmath
 bz2
-calendar
 Core
 ctype
 curl
 date
-dba
+dbase
 dom
+enchant
 ereg
 exif
 fileinfo
 filter
-ftp
 gd
-gettext
+gearman
+gmp
 hash
-iconv
-imagick
+igbinary
+imap
 intl
 json
 libxml
+mailparse
 mbstring
-mcrypt
+memcache
 memcached
 mhash
+mongo
+mongodb
 mysql
 mysqli
+mysqlnd
 openssl
 pcntl
 pcre
 PDO
 pdo_mysql
-pdo_pgsql
 pdo_sqlite
-pgsql
 Phar
-posix
+readline
 redis
 Reflection
 session
-shmop
 SimpleXML
 soap
 sockets
 SPL
 sqlite3
 standard
-sysvmsg
-sysvsem
-sysvshm
 tidy
 tokenizer
-wddx
-xdebug
+twig
 xml
 xmlreader
+xmlrpc
 xmlwriter
 xsl
+xslcache
+yaml
 Zend OPcache
 zip
 zlib
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -142,73 +154,72 @@ Zend OPcache
 
 ```
 [PHP Modules]
+amf
+amqp
 apc
 apcu
 bcmath
 bz2
-calendar
 Core
 ctype
 curl
 date
-dba
+dbase
 dom
+enchant
 ereg
 exif
 fileinfo
 filter
-ftp
 gd
-gettext
+gearman
+gmp
 hash
-iconv
-imagick
+igbinary
+imap
 intl
 json
 libxml
 mbstring
-mcrypt
+memcache
 memcached
 mhash
+mongo
+mongodb
 mysql
 mysqli
+mysqlnd
 openssl
 pcntl
 pcre
 PDO
 pdo_mysql
-pdo_pgsql
 pdo_sqlite
-pgsql
 Phar
-posix
+readline
 redis
 Reflection
 session
-shmop
 SimpleXML
 soap
 sockets
 SPL
 sqlite3
 standard
-sysvmsg
-sysvsem
-sysvshm
 tidy
 tokenizer
-wddx
-xdebug
+twig
 xml
 xmlreader
+xmlrpc
 xmlwriter
 xsl
+xslcache
 Zend OPcache
 zip
 zlib
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -217,64 +228,75 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apc
-apcu
+bcmath
+bz2
 calendar
 Core
 ctype
 curl
 date
+dba
 dom
 ereg
 exif
 fileinfo
 filter
 ftp
+gd
 gettext
+gmp
 hash
 iconv
-igbinary
 intl
 json
+ldap
 libxml
 mbstring
-memcache
-memcached
+mcrypt
 mhash
-msgpack
+mysql
+mysqli
+mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
+pdo_dblib
+pdo_mysql
+PDO_ODBC
+pdo_pgsql
+pdo_sqlite
+pgsql
 Phar
 posix
+pspell
 readline
-redis
 Reflection
 session
 shmop
 SimpleXML
+soap
 sockets
 SPL
+sqlite3
 standard
 sysvmsg
 sysvsem
 sysvshm
+tidy
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
+xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
+zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -283,62 +305,73 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
+bcmath
+bz2
 calendar
 Core
 ctype
 curl
 date
+dba
 dom
 exif
 fileinfo
 filter
 ftp
+gd
 gettext
+gmp
 hash
 iconv
-igbinary
 intl
 json
+ldap
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
+mcrypt
+mysqli
+mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
+pdo_dblib
+pdo_mysql
+PDO_ODBC
+pdo_pgsql
+pdo_sqlite
+pgsql
 Phar
+phpdbg_webhelper
 posix
+pspell
 readline
-redis
 Reflection
 session
 shmop
 SimpleXML
+soap
 sockets
 SPL
+sqlite3
 standard
 sysvmsg
 sysvsem
 sysvshm
+tidy
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
+xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
+zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -347,8 +380,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 bcmath
 bz2
 calendar
@@ -358,7 +389,6 @@ curl
 date
 dba
 dom
-enchant
 exif
 fileinfo
 filter
@@ -368,19 +398,12 @@ gettext
 gmp
 hash
 iconv
-igbinary
-imap
-interbase
 intl
 json
 ldap
 libxml
 mbstring
 mcrypt
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 odbc
@@ -389,23 +412,20 @@ pcntl
 pcre
 PDO
 pdo_dblib
-PDO_Firebird
 pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
+phpdbg_webhelper
 posix
 pspell
 readline
-recode
-redis
 Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 SPL
@@ -417,20 +437,16 @@ sysvshm
 tidy
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -439,8 +455,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 bcmath
 bz2
 calendar
@@ -450,7 +464,6 @@ curl
 date
 dba
 dom
-enchant
 exif
 fileinfo
 filter
@@ -460,18 +473,11 @@ gettext
 gmp
 hash
 iconv
-igbinary
-imap
-interbase
 intl
 json
 ldap
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 odbc
@@ -480,23 +486,20 @@ pcntl
 pcre
 PDO
 pdo_dblib
-PDO_Firebird
 pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
+phpdbg_webhelper
 posix
 pspell
 readline
-recode
-redis
 Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 sodium
@@ -509,20 +512,16 @@ sysvshm
 tidy
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -531,8 +530,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 bcmath
 bz2
 calendar
@@ -542,7 +539,6 @@ curl
 date
 dba
 dom
-enchant
 exif
 fileinfo
 filter
@@ -552,18 +548,11 @@ gettext
 gmp
 hash
 iconv
-igbinary
-imap
-interbase
 intl
 json
 ldap
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 odbc
@@ -572,23 +561,20 @@ pcntl
 pcre
 PDO
 pdo_dblib
-PDO_Firebird
 pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
+phpdbg_webhelper
 posix
 pspell
 readline
-recode
-redis
 Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 sodium
@@ -601,20 +587,16 @@ sysvshm
 tidy
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -623,8 +605,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 bcmath
 bz2
 calendar
@@ -634,7 +614,6 @@ curl
 date
 dba
 dom
-enchant
 exif
 FFI
 fileinfo
@@ -645,17 +624,11 @@ gettext
 gmp
 hash
 iconv
-igbinary
-imap
 intl
 json
 ldap
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 odbc
@@ -664,22 +637,20 @@ pcntl
 pcre
 PDO
 pdo_dblib
-PDO_Firebird
 pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
+phpdbg_webhelper
 posix
 pspell
 readline
-redis
 Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 sodium
@@ -691,20 +662,16 @@ sysvsem
 sysvshm
 tidy
 tokenizer
-xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -720,8 +687,8 @@ Core
 ctype
 curl
 date
+dba
 dom
-enchant
 exif
 FFI
 fileinfo
@@ -734,19 +701,24 @@ hash
 iconv
 intl
 json
+ldap
 libxml
 mbstring
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
+pdo_dblib
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
+phpdbg_webhelper
 posix
 pspell
 readline
@@ -789,8 +761,8 @@ Core
 ctype
 curl
 date
+dba
 dom
-enchant
 exif
 FFI
 fileinfo
@@ -803,19 +775,24 @@ hash
 iconv
 intl
 json
+ldap
 libxml
 mbstring
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
+pdo_dblib
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
+phpdbg_webhelper
 posix
 pspell
 readline
