@@ -3,6 +3,9 @@ These are extensions which are loaded by default on the following PHP versions. 
 
 ```
 [PHP Modules]
+amqp
+apc
+apcu
 bcmath
 bz2
 Core
@@ -23,6 +26,8 @@ json
 libxml
 mbstring
 mcrypt
+memcached
+mongodb
 mysql
 mysqli
 mysqlnd
@@ -35,6 +40,7 @@ pdo_sqlite
 Phar
 posix
 readline
+redis
 Reflection
 session
 shmop
