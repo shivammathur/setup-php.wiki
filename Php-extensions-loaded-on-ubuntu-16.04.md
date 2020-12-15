@@ -798,6 +798,7 @@ hash
 iconv
 intl
 json
+ldap
 libxml
 mbstring
 mysqli
@@ -867,6 +868,7 @@ hash
 iconv
 intl
 json
+ldap
 libxml
 mbstring
 mysqli
