@@ -37,6 +37,7 @@ mongo
 mysql
 mysqli
 mysqlnd
+openssl
 pcntl
 pcre
 PDO
@@ -75,10 +76,6 @@ Zend OPcache
 ## PHP 5.4
 
 ```
-
-Warning: PHP Startup: Unable to load dynamic library '/opt/local/lib/php54/extensions/no-debug-non-zts-20100525/openssl.so' - dlopen(/opt/local/lib/php54/extensions/no-debug-non-zts-20100525/openssl.so, 9): Library not loaded: /opt/local/lib/openssl-1.0/libssl.1.0.0.dylib
-  Referenced from: /opt/local/lib/php54/extensions/no-debug-non-zts-20100525/openssl.so
-  Reason: image not found in Unknown on line 0
 [PHP Modules]
 amf
 amqp
@@ -116,6 +113,7 @@ mongodb
 mysql
 mysqli
 mysqlnd
+openssl
 pcntl
 pcre
 PDO
@@ -154,10 +152,6 @@ Zend OPcache
 ## PHP 5.5
 
 ```
-
-Warning: PHP Startup: Unable to load dynamic library '/opt/local/lib/php55/extensions/no-debug-non-zts-20121212/openssl.so' - dlopen(/opt/local/lib/php55/extensions/no-debug-non-zts-20121212/openssl.so, 9): Library not loaded: /opt/local/lib/openssl-1.0/libssl.1.0.0.dylib
-  Referenced from: /opt/local/lib/php55/extensions/no-debug-non-zts-20121212/openssl.so
-  Reason: image not found in Unknown on line 0
 [PHP Modules]
 amf
 amqp
@@ -194,6 +188,7 @@ mongodb
 mysql
 mysqli
 mysqlnd
+openssl
 pcntl
 pcre
 PDO

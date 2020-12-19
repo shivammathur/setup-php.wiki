@@ -637,6 +637,8 @@ Zend OPcache
 
 ```
 [PHP Modules]
+amqp
+apcu
 bcmath
 bz2
 calendar
@@ -644,6 +646,7 @@ Core
 ctype
 curl
 date
+dba
 dom
 enchant
 exif
@@ -656,18 +659,28 @@ gettext
 gmp
 hash
 iconv
+igbinary
+imap
 intl
 json
 ldap
 libxml
 mbstring
+memcache
+memcached
+mongodb
+msgpack
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
+pdo_dblib
+PDO_Firebird
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
@@ -675,10 +688,12 @@ Phar
 posix
 pspell
 readline
+redis
 Reflection
 session
 shmop
 SimpleXML
+snmp
 soap
 sockets
 sodium
@@ -690,15 +705,19 @@ sysvsem
 sysvshm
 tidy
 tokenizer
+xdebug
 xml
 xmlreader
 xmlwriter
 xsl
+yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
+Xdebug
 Zend OPcache
 
 ```
