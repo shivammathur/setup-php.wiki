@@ -257,6 +257,7 @@ mbstring
 memcache
 memcached
 mhash
+mongodb
 msgpack
 openssl
 pcntl

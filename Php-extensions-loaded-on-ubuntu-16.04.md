@@ -267,6 +267,7 @@ mcrypt
 memcache
 memcached
 mhash
+mongodb
 msgpack
 mssql
 mysql
