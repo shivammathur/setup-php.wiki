@@ -21,6 +21,9 @@ RUN adduser --disabled-password --gecos '' runner \
 USER runner
 WORKDIR /home/runner
 
+RUN sudo mkdir -p /opt/hostedtoolcache \
+  && sudo chmod -R 777 /opt/hostedtoolcache
+
 RUN sudo curl -o runner.tar.gz -sSL https://github.com/actions/runner/releases/download/v${RUNNER_VERSION}/actions-runner-linux-x64-${RUNNER_VERSION}.tar.gz \
   && sudo tar xf runner.tar.gz \
   && sudo bash ./bin/installdependencies.sh || true
