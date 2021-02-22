@@ -47,10 +47,15 @@ Invoke-Expression "& { $(Invoke-RestMethod 'https://aka.ms/install-powershell.ps
 
 ## MacOS
 
-- `MacOS X Catalina 10.15` is supported.
+- `MacOS Catalina 10.15` and above are supported. Both Intel and Arm based macs are supported.
 - The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each workflow run.
 
-``` bash
-# Enable password-less sudo
-echo "%admin ALL = (ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
-```
+ - Run `visudo`
+   ``` bash
+   sudo visudo
+   ```
+ - Make the following change
+   ```diff
+   - %admin ALL=(ALL) ALL
+   + %admin ALL=(ALL) NOPASSWD: ALL
+   ```
