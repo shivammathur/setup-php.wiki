@@ -105,9 +105,11 @@ iconv
 imagick
 intl
 json
+ldap
 libxml
 mbstring
 mcrypt
+memcache
 memcached
 mhash
 mysql
@@ -180,9 +182,11 @@ iconv
 imagick
 intl
 json
+ldap
 libxml
 mbstring
 mcrypt
+memcache
 memcached
 mhash
 mysql

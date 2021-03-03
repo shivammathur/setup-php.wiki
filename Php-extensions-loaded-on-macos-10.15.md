@@ -24,6 +24,8 @@ gd
 gearman
 gmp
 hash
+http
+iconv
 igbinary
 imap
 intl
@@ -44,6 +46,8 @@ PDO
 pdo_mysql
 pdo_sqlite
 Phar
+propro
+raphf
 readline
 redis
 Reflection
@@ -98,6 +102,8 @@ gd
 gearman
 gmp
 hash
+http
+iconv
 igbinary
 imap
 intl
@@ -120,6 +126,8 @@ PDO
 pdo_mysql
 pdo_sqlite
 Phar
+propro
+raphf
 readline
 redis
 Reflection
@@ -174,6 +182,8 @@ gd
 gearman
 gmp
 hash
+http
+iconv
 igbinary
 imap
 intl
@@ -195,6 +205,8 @@ PDO
 pdo_mysql
 pdo_sqlite
 Phar
+propro
+raphf
 readline
 redis
 Reflection
