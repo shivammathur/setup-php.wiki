@@ -236,9 +236,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apc
-apcu
 calendar
 Core
 ctype
@@ -253,16 +250,11 @@ ftp
 gettext
 hash
 iconv
-igbinary
 intl
 json
 libxml
 mbstring
-memcache
-memcached
 mhash
-mongodb
-msgpack
 mysql
 mysqli
 mysqlnd
@@ -274,7 +266,6 @@ pdo_mysql
 Phar
 posix
 readline
-redis
 Reflection
 session
 shmop
@@ -287,18 +278,14 @@ sysvsem
 sysvshm
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -307,8 +294,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 calendar
 Core
 ctype
@@ -322,15 +307,10 @@ ftp
 gettext
 hash
 iconv
-igbinary
 intl
 json
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 openssl
@@ -341,7 +321,6 @@ pdo_mysql
 Phar
 posix
 readline
-redis
 Reflection
 session
 shmop
@@ -354,18 +333,14 @@ sysvsem
 sysvshm
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -374,8 +349,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 calendar
 Core
 ctype
@@ -389,15 +362,10 @@ ftp
 gettext
 hash
 iconv
-igbinary
 intl
 json
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 openssl
@@ -408,7 +376,6 @@ pdo_mysql
 Phar
 posix
 readline
-redis
 Reflection
 session
 shmop
@@ -421,18 +388,14 @@ sysvsem
 sysvshm
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -441,8 +404,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 calendar
 Core
 ctype
@@ -456,15 +417,10 @@ ftp
 gettext
 hash
 iconv
-igbinary
 intl
 json
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 openssl
@@ -475,7 +431,6 @@ pdo_mysql
 Phar
 posix
 readline
-redis
 Reflection
 session
 shmop
@@ -489,18 +444,14 @@ sysvsem
 sysvshm
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -509,8 +460,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 calendar
 Core
 ctype
@@ -524,15 +473,10 @@ ftp
 gettext
 hash
 iconv
-igbinary
 intl
 json
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 openssl
@@ -543,7 +487,6 @@ pdo_mysql
 Phar
 posix
 readline
-redis
 Reflection
 session
 shmop
@@ -557,18 +500,14 @@ sysvsem
 sysvshm
 tokenizer
 wddx
-xdebug
 xml
 xmlreader
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
@@ -577,8 +516,6 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
 bcmath
 bz2
 calendar
@@ -599,17 +536,12 @@ gettext
 gmp
 hash
 iconv
-igbinary
 imap
 intl
 json
 ldap
 libxml
 mbstring
-memcache
-memcached
-mongodb
-msgpack
 mysqli
 mysqlnd
 odbc
@@ -628,7 +560,6 @@ Phar
 posix
 pspell
 readline
-redis
 Reflection
 session
 shmop
@@ -645,20 +576,16 @@ sysvsem
 sysvshm
 tidy
 tokenizer
-xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
-yaml
 Zend OPcache
 zip
 zlib
-zmq
 
 [Zend Modules]
-Xdebug
 Zend OPcache
 
 ```
