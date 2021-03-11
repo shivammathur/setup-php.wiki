@@ -320,6 +320,8 @@ Zend OPcache
 
 ```
 [PHP Modules]
+amqp
+apcu
 bcmath
 bz2
 calendar
@@ -339,6 +341,7 @@ gettext
 gmp
 hash
 iconv
+igbinary
 imap
 interbase
 intl
@@ -347,6 +350,10 @@ ldap
 libxml
 mbstring
 mcrypt
+memcache
+memcached
+mongodb
+msgpack
 mysqli
 mysqlnd
 odbc
@@ -366,6 +373,7 @@ posix
 pspell
 readline
 recode
+redis
 Reflection
 session
 shmop
@@ -382,16 +390,20 @@ sysvshm
 tidy
 tokenizer
 wddx
+xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
+yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
+Xdebug
 Zend OPcache
 
 ```
@@ -480,6 +492,8 @@ Zend OPcache
 
 ```
 [PHP Modules]
+amqp
+apcu
 bcmath
 bz2
 calendar
@@ -499,6 +513,7 @@ gettext
 gmp
 hash
 iconv
+igbinary
 imap
 interbase
 intl
@@ -506,6 +521,10 @@ json
 ldap
 libxml
 mbstring
+memcache
+memcached
+mongodb
+msgpack
 mysqli
 mysqlnd
 odbc
@@ -525,6 +544,7 @@ posix
 pspell
 readline
 recode
+redis
 Reflection
 session
 shmop
@@ -542,16 +562,20 @@ sysvshm
 tidy
 tokenizer
 wddx
+xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
+yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
+Xdebug
 Zend OPcache
 
 ```
@@ -640,6 +664,8 @@ Zend OPcache
 
 ```
 [PHP Modules]
+amqp
+apcu
 bcmath
 bz2
 calendar
@@ -660,12 +686,17 @@ gettext
 gmp
 hash
 iconv
+igbinary
 imap
 intl
 json
 ldap
 libxml
 mbstring
+memcache
+memcached
+mongodb
+msgpack
 mysqli
 mysqlnd
 odbc
@@ -684,6 +715,7 @@ Phar
 posix
 pspell
 readline
+redis
 Reflection
 session
 shmop
@@ -700,16 +732,20 @@ sysvsem
 sysvshm
 tidy
 tokenizer
+xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
+yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
+Xdebug
 Zend OPcache
 
 ```
