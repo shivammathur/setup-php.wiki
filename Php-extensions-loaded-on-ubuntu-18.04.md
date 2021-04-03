@@ -8,10 +8,12 @@ apc
 apcu
 bcmath
 bz2
+calendar
 Core
 ctype
 curl
 date
+dba
 dom
 enchant
 ereg
@@ -20,10 +22,14 @@ fileinfo
 filter
 ftp
 gd
+gearman
 gettext
 gmp
 hash
+http
 iconv
+igbinary
+imagick
 intl
 json
 ldap
@@ -32,8 +38,10 @@ mbstring
 mcrypt
 memcache
 memcached
+mhash
 mongo
 mongodb
+msgpack
 mysql
 mysqli
 mysqlnd
@@ -47,7 +55,9 @@ pdo_sqlite
 pgsql
 Phar
 posix
+propro
 pspell
+raphf
 readline
 redis
 Reflection
@@ -60,21 +70,25 @@ SPL
 SQLite
 sqlite3
 standard
+sysvmsg
 sysvsem
 sysvshm
 tidy
 tokenizer
+wddx
 xdebug
 xml
 xmlreader
 xmlrpc
 xmlwriter
 xsl
+Zend OPcache
 zip
 zlib
 
 [Zend Modules]
 Xdebug
+Zend OPcache
 
 ```
 
@@ -82,6 +96,7 @@ Xdebug
 
 ```
 [PHP Modules]
+amqp
 apc
 apcu
 bcmath
@@ -93,15 +108,20 @@ curl
 date
 dba
 dom
+enchant
 ereg
 exif
 fileinfo
 filter
 ftp
 gd
+gearman
 gettext
+gmp
 hash
+http
 iconv
+igbinary
 imagick
 intl
 json
@@ -112,8 +132,12 @@ mcrypt
 memcache
 memcached
 mhash
+mongo
+mongodb
+msgpack
 mysql
 mysqli
+mysqlnd
 openssl
 pcntl
 pcre
@@ -124,6 +148,10 @@ pdo_sqlite
 pgsql
 Phar
 posix
+propro
+pspell
+raphf
+readline
 redis
 Reflection
 session
@@ -143,6 +171,7 @@ wddx
 xdebug
 xml
 xmlreader
+xmlrpc
 xmlwriter
 xsl
 Zend OPcache
@@ -159,6 +188,7 @@ Zend OPcache
 
 ```
 [PHP Modules]
+amqp
 apc
 apcu
 bcmath
@@ -170,15 +200,20 @@ curl
 date
 dba
 dom
+enchant
 ereg
 exif
 fileinfo
 filter
 ftp
 gd
+gearman
 gettext
+gmp
 hash
+http
 iconv
+igbinary
 imagick
 intl
 json
@@ -189,8 +224,12 @@ mcrypt
 memcache
 memcached
 mhash
+mongo
+mongodb
+msgpack
 mysql
 mysqli
+mysqlnd
 openssl
 pcntl
 pcre
@@ -201,6 +240,10 @@ pdo_sqlite
 pgsql
 Phar
 posix
+propro
+pspell
+raphf
+readline
 redis
 Reflection
 session
@@ -220,6 +263,7 @@ wddx
 xdebug
 xml
 xmlreader
+xmlrpc
 xmlwriter
 xsl
 Zend OPcache
@@ -916,7 +960,6 @@ mysqli
 mysqlnd
 openssl
 pcntl
-pcov
 pcre
 PDO
 pdo_mysql
