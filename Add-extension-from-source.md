@@ -1,10 +1,10 @@
 *This guide assumes that you have basic knowledge of compiling packages*
 
-## Add extensions from source
+## Add extensions from GitHub
 
-On `Ubuntu` and `macOS` extensions can be compiled and installed from source by suffixing the extension's name with `repository@version`.
+On `Ubuntu` and `macOS` extensions can be compiled and installed from a git repository by suffixing the extension's name with `repository@version`.
 
-For example to compile and install `mongodb` from source repository `mongodb/mongo-php-driver` and tag `v1.9`:
+For example to compile and install `mongodb` from its GitHub repository `mongodb/mongo-php-driver` and tag `v1.9`:
 
 ```yml
 - name: Setup PHP with mongodb from source
