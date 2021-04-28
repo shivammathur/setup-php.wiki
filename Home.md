@@ -7,6 +7,7 @@
 <h1 align="center">Setup PHP in GitHub Actions</h1>
 
 ## Index
+- [Add extension from source](https://github.com/shivammathur/setup-php/wiki/Add-extension-from-source)
 - [Dockerized self hosted runner on Ubuntu](https://github.com/shivammathur/setup-php/wiki/Dockerized-self-hosted-runner-on-Ubuntu)
 - [Dockerized self hosted runner on Windows](https://github.com/shivammathur/setup-php/wiki/Dockerized-self-hosted-runner-on-Windows)
 - [Php extensions loaded on macos 10.15](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-macos-10.15)
