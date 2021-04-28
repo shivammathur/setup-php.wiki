@@ -1,6 +1,6 @@
 *This guide assumes that you have basic knowledge of compiling packages*
 
-## Add extensions from GitHub
+## Add extension from GitHub
 
 On `Ubuntu` and `macOS` extensions can be compiled and installed from a git repository by suffixing the extension's name with `repository@version`.
 
@@ -30,7 +30,7 @@ For example to compile and install `csv` extension from its repository hosted on
     extensions: csv-https://gitlab.com/Girgias/csv-php-extension@0.3.1
 ```
 
-## Add extensions from a sub-directory
+## Add extension from a sub-directory
 
 If the extension is not in the git root directory of the repository, you can specify the sub-directory using the environment variable `<EXTENSION>_PATH`. For example for `protobuf`, the environment variable will be `PROTOBUF_PATH`.
 
@@ -44,7 +44,7 @@ If the extension is not in the git root directory of the repository, you can spe
     PROTOBUF_PATH: php/ext/google/protobuf
 ```
 
-## Add extensions with different configurations
+## Add extension with different configurations
 
 Extensions can require various configuration options. While compiling an extension the call to the configure script can look like this
 
@@ -72,7 +72,7 @@ For example to compile `http` extension from source:
     HTTP_CONFIGURE_OPTS: "--with-http"
 ```
 
-## Add required libraries for extensions
+## Add required libraries for the extension
 
 Some extensions require external libraries. To setup libraries along with compiling the extension the following environment variables are supported.
 
@@ -106,6 +106,6 @@ For example to compile and install `redis` extension with `lz4` support in a cro
     REDIS_DARWIN_LIBS: lz4
 ```
 
-## Cache extensions compiled from source
+## Cache extension compiled from source
 
 *work in progress*
