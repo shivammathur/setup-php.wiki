@@ -4,7 +4,7 @@ You can use this `Dockerfile` to setup a self hosted runner for GitHub Actions o
 
 ```Dockerfile
 FROM shivammathur/node:focal-slim
-# ubuntu:focal, ubuntu:bionic and ubuntu:xenial would also work
+# ubuntu:focal and ubuntu:bionic would also work
 # shivammathur/node docker images are optimised for setup-php
 
 ARG RUNNER_VERSION=ver
