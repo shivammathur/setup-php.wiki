@@ -969,6 +969,7 @@ Phar
 posix
 pspell
 readline
+redis
 Reflection
 session
 shmop
