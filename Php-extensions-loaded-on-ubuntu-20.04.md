@@ -775,6 +775,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 intl
 json
@@ -865,6 +866,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 intl
 json

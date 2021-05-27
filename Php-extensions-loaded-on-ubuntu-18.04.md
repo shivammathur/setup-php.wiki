@@ -492,6 +492,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -531,6 +532,7 @@ SimpleXML
 snmp
 soap
 sockets
+sodium
 SPL
 sqlite3
 standard
@@ -584,6 +586,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -676,6 +679,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -769,6 +773,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 intl
 json
@@ -859,6 +864,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 intl
 json
