@@ -304,6 +304,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -400,6 +401,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -439,6 +441,7 @@ SimpleXML
 snmp
 soap
 sockets
+sodium
 SPL
 sqlite3
 standard
@@ -493,6 +496,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -510,7 +514,6 @@ mysqlnd
 odbc
 openssl
 pcntl
-pcov
 pcre
 PDO
 pdo_dblib
@@ -533,6 +536,7 @@ SimpleXML
 snmp
 soap
 sockets
+sodium
 SPL
 sqlite3
 standard
@@ -587,6 +591,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -603,7 +608,6 @@ mysqlnd
 odbc
 openssl
 pcntl
-pcov
 pcre
 PDO
 pdo_dblib
@@ -681,6 +685,7 @@ gmp
 hash
 iconv
 igbinary
+imagick
 imap
 interbase
 intl
@@ -697,7 +702,6 @@ mysqlnd
 odbc
 openssl
 pcntl
-pcov
 pcre
 PDO
 pdo_dblib
