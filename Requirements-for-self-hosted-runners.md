@@ -1,8 +1,8 @@
-_**Note:** This guide is for using self hosted runner without docker. To setup a docker container with a self hosted runner follow this [guide](https://github.com/shivammathur/setup-php/wiki/Dockerised-self-hosted-runner-on-ubuntu)._
+_**Note:** This guide is for using self-hosted runners without docker. To set up a docker container with a self-hosted runner follow this [guide](https://github.com/shivammathur/setup-php/wiki/Dockerised-self-hosted-runner-on-ubuntu)._
 
 ---
 
-To setup a self-hosted runner for setup-php, make sure the following requirements are met on your system.
+To set up a self-hosted runner for setup-php, make sure the following requirements are met on your system.
 
 ## Linux/WSL
 
@@ -13,7 +13,7 @@ To setup a self-hosted runner for setup-php, make sure the following requirement
 apt-get update
 apt-get install sudo
 ```
-- The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each workflow run.
+- The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
 ```bash
 # Add user X to the sudo group and enable password-less sudo for all sudoers.
@@ -33,7 +33,7 @@ Connect your Windows docker service to a `WSL 1` distro using this [guide](https
 ## Windows
 
 - `Windows 7` and above are supported.
-- The runner needs a user account which has Administrative privileges.
+- The runner needs a user account that has Administrative privileges.
 ```pwsh
 # Check that it lists Administrators in Local Group Memberships
 net user $env:USERNAME | findstr "Local Group Memberships"
@@ -45,10 +45,20 @@ net user $env:USERNAME | findstr "Local Group Memberships"
 Invoke-Expression "& { $(Invoke-RestMethod 'https://aka.ms/install-powershell.ps1') } -AddToPath"
 ```
 
+- If you are using `composer`, installing `7z` will speed it up on `Windows`.
+
+```pwsh
+# Install choco
+$installScript = Invoke-WebRequest -Uri "https://community.chocolatey.org/install.ps1" -UseBasicParsing
+& ([scriptblock]::Create($installScript))
+# Install 7-Zip
+choco install -y --force 7zip.install
+```
+
 ## MacOS
 
-- `MacOS Catalina 10.15` and above are supported. Both Intel and Arm based macs are supported.
-- The runner needs a user account having password-less sudo access, otherwise you would have to enter the password on each workflow run.
+- `MacOS Catalina 10.15` and above are supported. Both Intel and ARM64 `macOS` are supported.
+- The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
  - Run `visudo`
    ``` bash
