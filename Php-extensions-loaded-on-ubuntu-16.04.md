@@ -988,7 +988,6 @@ sockets
 sodium
 SPL
 sqlite3
-sqlsrv
 standard
 sysvmsg
 sysvsem
