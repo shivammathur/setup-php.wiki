@@ -803,7 +803,6 @@ pdo_pgsql
 pdo_sqlite
 pgsql
 Phar
-phpdbg_webhelper
 posix
 pspell
 readline
