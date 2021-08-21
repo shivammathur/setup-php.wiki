@@ -936,6 +936,7 @@ Zend OPcache
 [PHP Modules]
 amqp
 apcu
+ast
 bcmath
 bz2
 calendar
@@ -943,6 +944,7 @@ Core
 ctype
 curl
 date
+dba
 dom
 enchant
 exif
@@ -957,6 +959,7 @@ hash
 iconv
 igbinary
 imagick
+imap
 intl
 json
 ldap
@@ -967,11 +970,15 @@ memcached
 msgpack
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
+pdo_dblib
+PDO_Firebird
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pdo_sqlsrv
