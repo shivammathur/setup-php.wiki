@@ -1,11 +1,11 @@
 ## Dockerfile
 
-You can use this `Dockerfile` to setup a self hosted runner for GitHub Actions on `Ubuntu`.
+You can use this `Dockerfile` to set up a Linux self-hosted runner for GitHub Actions.
 
 ```Dockerfile
-FROM shivammathur/node:focal-slim
-# ubuntu:focal and ubuntu:bionic would also work
-# shivammathur/node docker images are optimised for setup-php
+FROM shivammathur/node:latest
+# shivammathur/node docker images are optimized for setup-php
+# These base images will also work - ubuntu:focal, ubuntu:bionic, debian:bullseye, debian:buster, debian:stretch
 
 ARG RUNNER_VERSION=ver
 ARG RUNNER_URL=https://github.com/foo/bar
@@ -34,7 +34,7 @@ CMD [ "bash", "-c", "./config.sh --url ${RUNNER_URL} --token ${RUNNER_TOKEN}; ./
 ## Build
 
 Place the above `Dockerfile` in a directory and build an image.
-In the runner installation instructions you can find the `RUNNER_VERSION` from the curl command. Replace the values in the command below before executing.
+You can find the `RUNNER_VERSION` from the curl command in the runner installation instructions. Replace the values in the command below before executing.
 
 ```bash
 docker build -t linuxselfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
@@ -42,7 +42,7 @@ docker build -t linuxselfhosted:0.1 --build-arg RUNNER_VERSION=1.2.3 .
 
 ## Run
 
-In the runner installation instructions you can find the `RUNNER_URL` and `RUNNER_TOKEN` from the config command. Replace the values in the command below before executing.
+You can find the `RUNNER_URL` and `RUNNER_TOKEN` from the config command in the runner installation instructions. Replace the values in the command below before executing.
 
 ```bash
 docker run -it -e RUNNER_URL=https://github.com/foo/bar -e RUNNER_TOKEN=ABCDEFGHIJKLNMOPQRSTUVWXYZABC linuxselfhosted:0.1
