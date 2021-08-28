@@ -30,6 +30,7 @@ http
 iconv
 igbinary
 imagick
+imap
 intl
 json
 ldap
@@ -45,11 +46,13 @@ msgpack
 mysql
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
@@ -123,6 +126,7 @@ http
 iconv
 igbinary
 imagick
+imap
 intl
 json
 ldap
@@ -138,11 +142,13 @@ msgpack
 mysql
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
@@ -215,6 +221,7 @@ http
 iconv
 igbinary
 imagick
+imap
 intl
 json
 ldap
@@ -230,11 +237,13 @@ msgpack
 mysql
 mysqli
 mysqlnd
+odbc
 openssl
 pcntl
 pcre
 PDO
 pdo_mysql
+PDO_ODBC
 pdo_pgsql
 pdo_sqlite
 pgsql
