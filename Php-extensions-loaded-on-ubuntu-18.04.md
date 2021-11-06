@@ -976,7 +976,6 @@ libxml
 mbstring
 memcache
 memcached
-mongodb
 msgpack
 mysqli
 mysqlnd
@@ -1066,7 +1065,6 @@ libxml
 mbstring
 memcache
 memcached
-mongodb
 msgpack
 mysqli
 mysqlnd
