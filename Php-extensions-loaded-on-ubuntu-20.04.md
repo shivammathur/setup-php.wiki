@@ -958,6 +958,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 FFI
@@ -1047,6 +1048,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 FFI
