@@ -15,6 +15,7 @@ curl
 date
 dbase
 dom
+enchant
 ereg
 exif
 fileinfo
@@ -92,6 +93,7 @@ curl
 date
 dbase
 dom
+enchant
 ereg
 exif
 fileinfo
@@ -171,6 +173,7 @@ curl
 date
 dbase
 dom
+enchant
 ereg
 exif
 fileinfo

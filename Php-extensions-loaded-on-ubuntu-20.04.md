@@ -399,6 +399,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
@@ -494,6 +495,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
@@ -523,6 +525,7 @@ mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -589,6 +592,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
@@ -617,6 +621,7 @@ mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -683,6 +688,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
@@ -711,6 +717,7 @@ mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -719,6 +726,7 @@ pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
+pdo_sqlsrv
 pgsql
 Phar
 posix
@@ -736,6 +744,7 @@ sockets
 sodium
 SPL
 sqlite3
+sqlsrv
 standard
 sysvmsg
 sysvsem
@@ -980,12 +989,14 @@ libxml
 mbstring
 memcache
 memcached
+mongodb
 msgpack
 mysqli
 mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -1005,6 +1016,7 @@ Reflection
 session
 shmop
 SimpleXML
+snmp
 soap
 sockets
 sodium
@@ -1022,9 +1034,11 @@ xml
 xmlreader
 xmlwriter
 xsl
+yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
 Xdebug
