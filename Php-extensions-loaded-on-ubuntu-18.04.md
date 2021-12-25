@@ -1068,6 +1068,7 @@ libxml
 mbstring
 memcache
 memcached
+mongodb
 msgpack
 mysqli
 mysqlnd
