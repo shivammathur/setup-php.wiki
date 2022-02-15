@@ -16,8 +16,8 @@ apt-get install sudo
 - The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
 ```bash
-# Add user X to the sudo group and enable password-less sudo for all sudoers.
-usermod -a -G sudo X
+# Add your user to the sudo group and enable password-less sudo for all sudoers.
+usermod -a -G sudo "$(id -un)"
 echo "%sudo ALL = (ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
 ```
 - If your workflow uses [services](https://help.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idservices), then make sure docker is installed.
