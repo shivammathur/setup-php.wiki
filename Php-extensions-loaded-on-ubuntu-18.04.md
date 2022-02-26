@@ -437,6 +437,7 @@ pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
+pdo_sqlsrv
 pgsql
 Phar
 posix
@@ -454,6 +455,7 @@ sockets
 sodium
 SPL
 sqlite3
+sqlsrv
 standard
 sysvmsg
 sysvsem
