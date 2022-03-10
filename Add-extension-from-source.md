@@ -93,7 +93,7 @@ For example to compile and install `redis` extension with `lz4` support in a cro
     if [ "$(uname -s)" = "Linux" ]; then
       echo "::set-output name=lz4-dir::/usr"
     else
-      echo "::set-output name=lz4-dir::$(brew --prefix lz4)"
+      echo "::set-output name=lz4-dir::$(brew --prefix)/opt/lz4"
     fi
 - name: Setup PHP with redis from source with lz4 support
   uses: shivammathur/setup-php@v2
@@ -101,7 +101,7 @@ For example to compile and install `redis` extension with `lz4` support in a cro
     php-version: '8.0'
     extensions: redis-phpredis/phpredis@5.3.4
   env:
-    REDIS_CONFIGURE_OPTS: --enable-redis  --enable-redis-lz4 --with-liblz4=${{ steps.check.lz4.lz4-dir }}
+    REDIS_CONFIGURE_OPTS: --enable-redis  --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4-dir }}
     REDIS_LINUX_LIBS: liblz4-dev
     REDIS_DARWIN_LIBS: lz4
 ```
