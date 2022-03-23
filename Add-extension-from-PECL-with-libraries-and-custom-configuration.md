@@ -17,7 +17,7 @@ So `setup-php` supports the following environment variables.
   - `<EXTENSION>_CONFIGURE_PREFIX_OPTS`
   - `<EXTENSION>_CONFIGURE_SUFFIX_OPTS` or `<EXTENSION>_CONFIGURE_OPTS` (alias)
 
-For example to install `http` extension with configure options:
+For example to install `pecl_http` extension with configure options:
 
 ```yml
 - name: Setup PHP with http from source
@@ -26,8 +26,8 @@ For example to install `http` extension with configure options:
     php-version: '8.0'  
     extensions: pecl_http-4.2.0
   env:
-    HTTP_CONFIGURE_PREFIX_OPTS: "CFLAGS=-Wno-implicit-function-declaration"
-    HTTP_CONFIGURE_OPTS: "--with-http"
+    HTTP_CONFIGURE_PREFIX_OPTS: CFLAGS=-Wno-implicit-function-declaration
+    HTTP_CONFIGURE_OPTS: --with-http
 ```
 
 ## Add required libraries for the extension
