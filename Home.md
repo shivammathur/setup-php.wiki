@@ -8,6 +8,7 @@
 
 ## Index
 - [Add extension from source](https://github.com/shivammathur/setup-php/wiki/Add-extension-from-source)
+- [Add extension from PECL with libraries and custom configuration](https://github.com/shivammathur/setup-php/wiki/Add-extension-from-PECL-with-libraries-and-custom-configuration)
 - [Dockerized self-hosted runner on Linux](https://github.com/shivammathur/setup-php/wiki/Dockerized-self-hosted-runner-on-Linux)
 - [Dockerized self-hosted runner on Windows](https://github.com/shivammathur/setup-php/wiki/Dockerized-self-hosted-runner-on-Windows)
 - [Php extensions loaded on macos 10.15](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-macos-10.15)
