@@ -59,7 +59,7 @@ For example to install `redis` extension with `lz4` support using PECL in a cros
     php-version: '8.0'
     extensions: redis-5.3.6
   env:
-    REDIS_CONFIGURE_OPTS: --enable-redis  --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4-dir }}
+    REDIS_CONFIGURE_OPTS: --enable-redis --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4-dir }}
     REDIS_LINUX_LIBS: liblz4-dev
     REDIS_DARWIN_LIBS: lz4
 ```
