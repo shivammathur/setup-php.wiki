@@ -17,7 +17,7 @@ So `setup-php` supports the following environment variables.
   - `<EXTENSION>_CONFIGURE_PREFIX_OPTS`
   - `<EXTENSION>_CONFIGURE_SUFFIX_OPTS` or `<EXTENSION>_CONFIGURE_OPTS` (alias)
 
-For example to compile `http` extension from source:
+For example to install `http` extension with configure options:
 
 ```yml
 - name: Setup PHP with http from source
@@ -42,7 +42,7 @@ If you are using a single operating system in a workflow, then you can use `<EXT
 
 Libraries on Ubuntu are installed using `apt`. On macOS libraries are installed using Homebrew.
 
-For example to compile and install `redis` extension with `lz4` support in a cross-platform workflow:
+For example to install `redis` extension with `lz4` support using PECL in a cross-platform workflow:
 
 ```yml
 - name: Get liblz4 directory
