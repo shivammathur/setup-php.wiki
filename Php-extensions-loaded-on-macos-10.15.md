@@ -263,7 +263,6 @@ json
 ldap
 libxml
 mbstring
-mcrypt
 mhash
 mysql
 mysqli
@@ -339,7 +338,6 @@ json
 ldap
 libxml
 mbstring
-mcrypt
 mysqli
 mysqlnd
 odbc
@@ -414,7 +412,6 @@ json
 ldap
 libxml
 mbstring
-mcrypt
 mysqli
 mysqlnd
 odbc
