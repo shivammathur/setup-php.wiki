@@ -17,6 +17,8 @@ So `setup-php` supports the following environment variables.
   - `<EXTENSION>_CONFIGURE_PREFIX_OPTS`
   - `<EXTENSION>_CONFIGURE_SUFFIX_OPTS` or `<EXTENSION>_CONFIGURE_OPTS` (alias)
 
+**Note:** `<EXTENSION>_CONFIGURE_SUFFIX_OPTS` or `<EXTENSION>_CONFIGURE_OPTS` is supported on PHP 5.4 and above.
+
 For example to install `pecl_http` extension with configure options:
 
 ```yml
