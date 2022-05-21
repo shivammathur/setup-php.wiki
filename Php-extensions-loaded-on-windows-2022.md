@@ -504,7 +504,6 @@ xml
 xmlreader
 xmlwriter
 Zend OPcache
-zip
 zlib
 
 [Zend Modules]
