@@ -518,6 +518,7 @@ mbstring
 mcrypt
 memcache
 memcached
+mongodb
 msgpack
 mysqli
 mysqlnd
