@@ -493,6 +493,7 @@ openssl
 pcre
 PDO
 Phar
+random
 readline
 Reflection
 session

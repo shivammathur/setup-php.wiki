@@ -875,6 +875,7 @@ pgsql
 Phar
 posix
 pspell
+random
 readline
 Reflection
 session
