@@ -32,7 +32,7 @@ For example to compile and install `csv` extension from its repository hosted on
 
 ## Add extension from a sub-directory
 
-If the extension is not in the git root directory of the repository, you can specify the sub-directory using the environment variable `<EXTENSION>_PATH`. For example for `protobuf`, the environment variable will be `PROTOBUF_PATH`.
+If the extension is not in the root directory of the repository, you can specify the sub-directory using the environment variable `<EXTENSION>_PATH`. For example for `protobuf`, the environment variable will be `PROTOBUF_PATH`.
 
 ```yml
 - name: Setup PHP with protobuf from source
