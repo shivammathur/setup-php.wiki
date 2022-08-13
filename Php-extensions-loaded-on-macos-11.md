@@ -20,7 +20,6 @@ ereg
 exif
 fileinfo
 filter
-gd
 gearman
 gmp
 hash
@@ -98,7 +97,6 @@ ereg
 exif
 fileinfo
 filter
-gd
 gearman
 gmp
 hash
@@ -178,7 +176,6 @@ ereg
 exif
 fileinfo
 filter
-gd
 gearman
 gmp
 hash

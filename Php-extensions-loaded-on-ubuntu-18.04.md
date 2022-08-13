@@ -353,7 +353,6 @@ Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 SPL
@@ -449,7 +448,6 @@ Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 sodium
@@ -548,7 +546,6 @@ Reflection
 session
 shmop
 SimpleXML
-snmp
 soap
 sockets
 sodium
