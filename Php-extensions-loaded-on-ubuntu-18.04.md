@@ -546,6 +546,7 @@ Reflection
 session
 shmop
 SimpleXML
+snmp
 soap
 sockets
 sodium
