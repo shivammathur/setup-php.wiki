@@ -782,6 +782,7 @@ Zend OPcache
 [PHP Modules]
 amqp
 apcu
+ast
 bcmath
 bz2
 calendar
@@ -791,6 +792,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 FFI
@@ -819,6 +821,7 @@ mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -827,6 +830,7 @@ pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
+pdo_sqlsrv
 pgsql
 Phar
 posix
@@ -843,6 +847,7 @@ sockets
 sodium
 SPL
 sqlite3
+sqlsrv
 standard
 sysvmsg
 sysvsem
@@ -873,6 +878,7 @@ Zend OPcache
 [PHP Modules]
 amqp
 apcu
+ast
 bcmath
 bz2
 calendar
@@ -882,6 +888,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 FFI
@@ -910,6 +917,7 @@ mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -918,6 +926,7 @@ pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
+pdo_sqlsrv
 pgsql
 Phar
 posix
@@ -934,6 +943,7 @@ sockets
 sodium
 SPL
 sqlite3
+sqlsrv
 standard
 sysvmsg
 sysvsem
@@ -963,6 +973,7 @@ Zend OPcache
 [PHP Modules]
 amqp
 apcu
+ast
 bcmath
 bz2
 calendar
@@ -972,6 +983,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 FFI
@@ -1000,6 +1012,7 @@ mysqlnd
 odbc
 openssl
 pcntl
+pcov
 pcre
 PDO
 pdo_dblib
@@ -1008,6 +1021,7 @@ pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
+pdo_sqlsrv
 pgsql
 Phar
 posix
@@ -1024,6 +1038,7 @@ sockets
 sodium
 SPL
 sqlite3
+sqlsrv
 standard
 sysvmsg
 sysvsem
