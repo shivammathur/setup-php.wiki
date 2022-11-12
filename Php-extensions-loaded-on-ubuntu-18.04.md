@@ -1119,6 +1119,7 @@ xml
 xmlreader
 xmlwriter
 xsl
+yaml
 Zend OPcache
 zip
 zlib
