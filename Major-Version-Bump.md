@@ -1,3 +1,5 @@
+***Note:** This is an internal developer guide for the setup-php project.*
+
 ## New Stable version.
 - Make the new version stable on homebrew/php tap and php-builder(should be automatic on this one).
 
