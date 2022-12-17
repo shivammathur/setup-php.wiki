@@ -325,6 +325,7 @@ mcrypt
 memcache
 memcached
 mhash
+mongo
 mongodb
 msgpack
 mssql
