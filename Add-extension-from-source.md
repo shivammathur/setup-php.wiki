@@ -16,6 +16,8 @@ For example to compile and install `mongodb` from its GitHub repository `mongodb
 
 The version can be a branch name or tag as supported by `git clone -b <name>`. The clone is performed recursively, i.e. submodules if any, will be cloned as well.
 
+The format is `<extension-name>-<repository>@<branch/tag>`
+
 ## Add extension from other git providers
 
 By default, the extension repository is cloned from GitHub. If the extension is hosted on any other git provider. You need to specify the complete repository URL.
