@@ -1044,7 +1044,6 @@ Zend OPcache
 [PHP Modules]
 amqp
 apcu
-ast
 bcmath
 bz2
 calendar
@@ -1054,7 +1053,6 @@ curl
 date
 dba
 dom
-ds
 enchant
 exif
 FFI
@@ -1091,7 +1089,6 @@ pdo_mysql
 PDO_ODBC
 pdo_pgsql
 pdo_sqlite
-pdo_sqlsrv
 pgsql
 Phar
 posix
@@ -1103,12 +1100,12 @@ Reflection
 session
 shmop
 SimpleXML
+snmp
 soap
 sockets
 sodium
 SPL
 sqlite3
-sqlsrv
 standard
 sysvmsg
 sysvsem
@@ -1124,6 +1121,7 @@ yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
 Xdebug
