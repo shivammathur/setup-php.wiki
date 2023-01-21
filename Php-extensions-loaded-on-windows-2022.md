@@ -98,31 +98,38 @@ ctype
 curl
 date
 dom
+ereg
 filter
+ftp
 hash
 iconv
 json
 libxml
 mbstring
+mcrypt
+mhash
 mysqlnd
+odbc
 openssl
 pcre
 PDO
 Phar
-random
-readline
 Reflection
 session
 SimpleXML
 SPL
 standard
 tokenizer
+wddx
 xml
 xmlreader
 xmlwriter
+Zend OPcache
+zip
 zlib
 
 [Zend Modules]
+Zend OPcache
 
 ```
 
@@ -137,31 +144,38 @@ ctype
 curl
 date
 dom
+ereg
 filter
+ftp
 hash
 iconv
 json
 libxml
 mbstring
+mcrypt
+mhash
 mysqlnd
+odbc
 openssl
 pcre
 PDO
 Phar
-random
-readline
 Reflection
 session
 SimpleXML
 SPL
 standard
 tokenizer
+wddx
 xml
 xmlreader
 xmlwriter
+Zend OPcache
+zip
 zlib
 
 [Zend Modules]
+Zend OPcache
 
 ```
 
