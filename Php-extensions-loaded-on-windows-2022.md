@@ -51,7 +51,6 @@ bcmath
 calendar
 Core
 ctype
-curl
 date
 dom
 ereg
@@ -66,7 +65,6 @@ mcrypt
 mhash
 mysqlnd
 odbc
-openssl
 pcre
 PDO
 Phar
