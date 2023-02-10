@@ -52,7 +52,7 @@ choco install -y --force 7zip.install
 
 ## MacOS
 
-- `MacOS Catalina 10.15` and above are supported. Both Intel and ARM64 `macOS` are supported.
+- `MacOS Big Sur 11.x` and above are supported. Both Intel and ARM64 `macOS` are supported.
 - The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
  - Run `visudo`
