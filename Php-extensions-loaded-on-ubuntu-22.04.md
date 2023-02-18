@@ -400,6 +400,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
@@ -497,6 +498,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
@@ -595,6 +597,7 @@ curl
 date
 dba
 dom
+ds
 enchant
 exif
 fileinfo
