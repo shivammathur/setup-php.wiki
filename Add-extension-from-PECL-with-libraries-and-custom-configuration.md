@@ -1,4 +1,4 @@
-*This guide assumes that you have basic knowledge of compiling packages*
+*This guide is written for developers with basic knowledge of compiling packages, if you have any questions please feel free to ask [here](https://github.com/shivammathur/setup-php/discussions/new?category=q-a-help).*
 
 On `Ubuntu` and `macOS` extensions can be compiled using PECL with required libraries and custom configure options.
 
@@ -51,17 +51,17 @@ For example to install `redis` extension with `lz4` support using PECL in a cros
   id: lz4
   run: |
     if [ "$(uname -s)" = "Linux" ]; then
-      echo "::set-output name=lz4-dir::/usr"
+      echo "lz4_dir=/usr" >> "$GITHUB_OUTPUT"
     else
-      echo "::set-output name=lz4-dir::$(brew --prefix)/opt/lz4"
+      echo "lz4_dir=$(brew --prefix)/opt/lz4" >> "$GITHUB_OUTPUT"
     fi
 - name: Setup PHP with redis from source with lz4 support
   uses: shivammathur/setup-php@v2
   with:
     php-version: '8.0'
-    extensions: redis-5.3.6
+    extensions: redis-5.3.7
   env:
-    REDIS_CONFIGURE_OPTS: --enable-redis --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4-dir }}
+    REDIS_CONFIGURE_OPTS: --enable-redis --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4_dir }}
     REDIS_LINUX_LIBS: liblz4-dev
     REDIS_DARWIN_LIBS: lz4
 ```
