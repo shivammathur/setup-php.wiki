@@ -4,19 +4,19 @@
 
 On `Ubuntu` and `macOS` extensions can be compiled and installed from a git repository by suffixing the extension's name with `repository@version`.
 
-For example to compile and install `mongodb` from its GitHub repository `mongodb/mongo-php-driver` and tag `v1.9`:
+For example to compile and install `mongodb` from its GitHub repository `mongodb/mongo-php-driver` and tag `1.15.0`:
 
 ```yml
 - name: Setup PHP with mongodb from source
   uses: shivammathur/setup-php@v2
   with:
-    php-version: '7.4'  
-    extensions: mongodb-mongodb/mongo-php-driver@v1.9
+    php-version: '8.2'
+    extensions: mongodb-mongodb/mongo-php-driver@1.15.0
 ```
 
 The version can be a branch name or tag as supported by `git clone -b <name>`. The clone is performed recursively, i.e. submodules if any, will be cloned as well.
 
-The format is `<extension-name>-<repository>@<branch/tag>`
+The input format is `<extension-name>`-`<repository>`@`<branch/tag>`.
 
 ## Add extension from other git providers
 
@@ -93,21 +93,17 @@ For example to compile and install `redis` extension with `lz4` support in a cro
   id: lz4
   run: |
     if [ "$(uname -s)" = "Linux" ]; then
-      echo "::set-output name=lz4-dir::/usr"
+      echo "lz4_dir=/usr" >> "$GITHUB_OUTPUT"
     else
-      echo "::set-output name=lz4-dir::$(brew --prefix)/opt/lz4"
+      echo "lz4_dir=$(brew --prefix)/opt/lz4" >> "$GITHUB_OUTPUT"
     fi
 - name: Setup PHP with redis from source with lz4 support
   uses: shivammathur/setup-php@v2
   with:
     php-version: '8.0'
-    extensions: redis-phpredis/phpredis@5.3.4
+    extensions: redis-phpredis/phpredis@5.3.7
   env:
-    REDIS_CONFIGURE_OPTS: --enable-redis  --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4-dir }}
+    REDIS_CONFIGURE_OPTS: --enable-redis  --enable-redis-lz4 --with-liblz4=${{ steps.lz4.outputs.lz4_dir }}
     REDIS_LINUX_LIBS: liblz4-dev
     REDIS_DARWIN_LIBS: lz4
 ```
-
-## Cache extension compiled from source
-
-*work in progress*
