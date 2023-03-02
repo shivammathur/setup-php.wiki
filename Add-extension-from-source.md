@@ -1,4 +1,4 @@
-*This guide assumes that you have basic knowledge of compiling packages*
+*This guide is written for developers with basic knowledge of compiling packages, if you have any questions please feel free to ask [here](https://github.com/shivammathur/setup-php/discussions/new?category=q-a-help).*
 
 ## Add extension from GitHub
 
