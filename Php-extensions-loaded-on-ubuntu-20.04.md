@@ -1309,7 +1309,6 @@ pdo_sqlsrv
 pgsql
 Phar
 posix
-pspell
 random
 readline
 redis
