@@ -1224,6 +1224,7 @@ Reflection
 session
 shmop
 SimpleXML
+snmp
 soap
 sockets
 sodium
@@ -1245,6 +1246,7 @@ yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
 Xdebug
@@ -1316,6 +1318,7 @@ Reflection
 session
 shmop
 SimpleXML
+snmp
 soap
 sockets
 sodium
@@ -1337,6 +1340,7 @@ yaml
 Zend OPcache
 zip
 zlib
+zmq
 
 [Zend Modules]
 Xdebug
