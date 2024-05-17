@@ -14,6 +14,7 @@
 - [Php extensions loaded on macos 13](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-macos-13)
 - [Php extensions loaded on macos 12](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-macos-12)
 - [Php extensions loaded on macos 11](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-macos-11)
+- [Php extensions loaded on ubuntu 24.04](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-ubuntu-24.04)
 - [Php extensions loaded on ubuntu 22.04](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-ubuntu-22.04)
 - [Php extensions loaded on ubuntu 20.04](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-ubuntu-20.04)
 - [Php extensions loaded on windows 2022](https://github.com/shivammathur/setup-php/wiki/Php-extensions-loaded-on-windows-2022)
