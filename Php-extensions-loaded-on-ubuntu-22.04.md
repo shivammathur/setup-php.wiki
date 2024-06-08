@@ -1108,7 +1108,6 @@ mysqlnd
 odbc
 openssl
 pcntl
-pcov
 pcre
 PDO
 pdo_dblib
