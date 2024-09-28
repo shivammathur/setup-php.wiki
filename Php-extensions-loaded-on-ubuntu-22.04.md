@@ -1283,6 +1283,7 @@ hash
 iconv
 igbinary
 imagick
+imap
 intl
 json
 ldap
