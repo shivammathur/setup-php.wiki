@@ -332,6 +332,7 @@ mssql
 mysql
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
@@ -525,6 +526,7 @@ mongodb
 msgpack
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
@@ -623,6 +625,7 @@ mongodb
 msgpack
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
@@ -721,6 +724,7 @@ mongodb
 msgpack
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
@@ -819,6 +823,7 @@ mongodb
 msgpack
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
@@ -915,6 +920,7 @@ mongodb
 msgpack
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
@@ -1010,6 +1016,7 @@ mongodb
 msgpack
 mysqli
 mysqlnd
+OAuth
 odbc
 openssl
 pcntl
