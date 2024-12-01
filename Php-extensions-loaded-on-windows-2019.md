@@ -3,41 +3,41 @@ These are extensions which are loaded by default on the following PHP versions. 
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-ereg
-filter
-ftp
-hash
-iconv
-json
-libxml
-mbstring
-mcrypt
-mhash
-mysqlnd
-odbc
-openssl
-pcre
-PDO
-Phar
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+ereg (builtin)
+filter (builtin)
+ftp (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mcrypt (builtin)
+mhash (builtin)
+mysqlnd (builtin)
+odbc (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
 
@@ -47,41 +47,41 @@ zlib
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-ereg
-filter
-ftp
-hash
-iconv
-json
-libxml
-mbstring
-mcrypt
-mhash
-mysqlnd
-odbc
-openssl
-pcre
-PDO
-Phar
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+ereg (builtin)
+filter (builtin)
+ftp (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mcrypt (builtin)
+mhash (builtin)
+mysqlnd (builtin)
+odbc (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
 
@@ -91,45 +91,45 @@ zlib
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-ereg
-filter
-ftp
-hash
-iconv
-json
-libxml
-mbstring
-mcrypt
-mhash
-mysqlnd
-odbc
-openssl
-pcre
-PDO
-Phar
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+ereg (builtin)
+filter (builtin)
+ftp (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mcrypt (builtin)
+mhash (builtin)
+mysqlnd (builtin)
+odbc (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -137,45 +137,45 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-ereg
-filter
-ftp
-hash
-iconv
-json
-libxml
-mbstring
-mcrypt
-mhash
-mysqlnd
-odbc
-openssl
-pcre
-PDO
-Phar
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+ereg (builtin)
+filter (builtin)
+ftp (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mcrypt (builtin)
+mhash (builtin)
+mysqlnd (builtin)
+odbc (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -183,41 +183,41 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mcrypt
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mcrypt (builtin)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -225,42 +225,42 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mcrypt
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mcrypt (builtin)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -268,41 +268,41 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -310,41 +310,41 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-wddx
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+wddx (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -352,40 +352,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -393,40 +393,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -434,40 +434,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zip
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zip (builtin)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -475,40 +475,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-random
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+random (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -516,40 +516,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-random
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+random (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -557,40 +557,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-random
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+random (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 
@@ -598,40 +598,40 @@ Zend OPcache
 
 ```
 [PHP Modules]
-bcmath
-calendar
-Core
-ctype
-curl
-date
-dom
-filter
-hash
-iconv
-json
-libxml
-mbstring
-mysqlnd
-openssl
-pcre
-PDO
-Phar
-random
-readline
-Reflection
-session
-SimpleXML
-SPL
-standard
-tokenizer
-xml
-xmlreader
-xmlwriter
-Zend OPcache
-zlib
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+random (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (shared)
+zlib (builtin)
 
 [Zend Modules]
-Zend OPcache
+Zend OPcache (shared)
 
 ```
 

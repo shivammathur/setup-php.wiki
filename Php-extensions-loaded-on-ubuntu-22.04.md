@@ -3,95 +3,95 @@ These are extensions which are loaded by default on the following PHP versions. 
 
 ```
 [PHP Modules]
-amqp
-apc
-apcu
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-enchant
-ereg
-exif
-fileinfo
-filter
-ftp
-gd
-gearman
-gettext
-gmp
-hash
-http
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-mcrypt
-memcache
-memcached
-mhash
-mongo
-mongodb
-msgpack
-mysql
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pgsql
-Phar
-posix
-propro
-pspell
-raphf
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-soap
-sockets
-SPL
-SQLite
-sqlite3
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-Zend OPcache
-zip
-zlib
+amqp (shared)
+apc (shared)
+apcu (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+enchant (shared)
+ereg (builtin)
+exif (shared)
+fileinfo (builtin)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gearman (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+http (shared)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+mcrypt (shared)
+memcache (shared)
+memcached (shared)
+mhash (builtin)
+mongo (shared)
+mongodb (shared)
+msgpack (shared)
+mysql (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+propro (shared)
+pspell (shared)
+raphf (shared)
+readline (builtin)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+soap (shared)
+sockets (shared)
+SPL (builtin)
+SQLite (shared)
+sqlite3 (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -99,94 +99,94 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apc
-apcu
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-enchant
-ereg
-exif
-fileinfo
-filter
-ftp
-gd
-gearman
-gettext
-gmp
-hash
-http
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-mcrypt
-memcache
-memcached
-mhash
-mongo
-mongodb
-msgpack
-mysql
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pgsql
-Phar
-posix
-propro
-pspell
-raphf
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-soap
-sockets
-SPL
-sqlite3
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-Zend OPcache
-zip
-zlib
+amqp (shared)
+apc (shared)
+apcu (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+enchant (shared)
+ereg (builtin)
+exif (shared)
+fileinfo (builtin)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gearman (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+http (shared)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+mcrypt (shared)
+memcache (shared)
+memcached (shared)
+mhash (builtin)
+mongo (shared)
+mongodb (shared)
+msgpack (shared)
+mysql (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+propro (shared)
+pspell (shared)
+raphf (shared)
+readline (builtin)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+soap (shared)
+sockets (shared)
+SPL (builtin)
+sqlite3 (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -194,94 +194,94 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apc
-apcu
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-enchant
-ereg
-exif
-fileinfo
-filter
-ftp
-gd
-gearman
-gettext
-gmp
-hash
-http
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-mcrypt
-memcache
-memcached
-mhash
-mongo
-mongodb
-msgpack
-mysql
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pgsql
-Phar
-posix
-propro
-pspell
-raphf
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-soap
-sockets
-SPL
-sqlite3
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-Zend OPcache
-zip
-zlib
+amqp (shared)
+apc (shared)
+apcu (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+enchant (shared)
+ereg (builtin)
+exif (shared)
+fileinfo (builtin)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gearman (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+http (shared)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+mcrypt (shared)
+memcache (shared)
+memcached (shared)
+mhash (builtin)
+mongo (shared)
+mongodb (shared)
+msgpack (shared)
+mysql (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+propro (shared)
+pspell (shared)
+raphf (shared)
+readline (builtin)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+soap (shared)
+sockets (shared)
+SPL (builtin)
+sqlite3 (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -289,99 +289,99 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apc
-apcu
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-enchant
-ereg
-exif
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-interbase
-intl
-json
-ldap
-libxml
-mbstring
-mcrypt
-memcache
-memcached
-mhash
-mongo
-mongodb
-msgpack
-mssql
-mysql
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pgsql
-Phar
-posix
-pspell
-readline
-recode
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-SPL
-sqlite3
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apc (shared)
+apcu (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+enchant (shared)
+ereg (builtin)
+exif (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+interbase (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+mcrypt (shared)
+memcache (shared)
+memcached (shared)
+mhash (builtin)
+mongo (shared)
+mongodb (shared)
+msgpack (shared)
+mssql (shared)
+mysql (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+recode (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+SPL (builtin)
+sqlite3 (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -389,97 +389,97 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-interbase
-intl
-json
-ldap
-libxml
-mbstring
-mcrypt
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-recode
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+interbase (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+mcrypt (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+recode (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (shared)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -487,99 +487,99 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-interbase
-intl
-json
-ldap
-libxml
-mbstring
-mcrypt
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcov
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-recode
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+interbase (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+mcrypt (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcov (shared)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+recode (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (shared)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -587,98 +587,98 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-interbase
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcov
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-recode
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+interbase (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcov (shared)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+recode (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -686,98 +686,98 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-interbase
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcov
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-recode
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-wddx
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+interbase (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcov (shared)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+recode (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+wddx (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -785,96 +785,96 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcov
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlrpc
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (shared)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcov (shared)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlrpc (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -882,95 +882,95 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcov
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (builtin)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcov (shared)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -978,95 +978,95 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-OAuth
-odbc
-openssl
-pcntl
-pcov
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (builtin)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+OAuth (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcov (shared)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -1074,94 +1074,94 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-random
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (builtin)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+random (builtin)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -1169,94 +1169,94 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-pspell
-random
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (builtin)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+pspell (shared)
+random (builtin)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -1264,93 +1264,93 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-random
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (builtin)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+random (builtin)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
@@ -1358,93 +1358,93 @@ Zend OPcache
 
 ```
 [PHP Modules]
-amqp
-apcu
-ast
-bcmath
-bz2
-calendar
-Core
-ctype
-curl
-date
-dba
-dom
-ds
-enchant
-exif
-FFI
-fileinfo
-filter
-ftp
-gd
-gettext
-gmp
-hash
-iconv
-igbinary
-imagick
-imap
-intl
-json
-ldap
-libxml
-mbstring
-memcache
-memcached
-mongodb
-msgpack
-mysqli
-mysqlnd
-odbc
-openssl
-pcntl
-pcre
-PDO
-pdo_dblib
-PDO_Firebird
-pdo_mysql
-PDO_ODBC
-pdo_pgsql
-pdo_sqlite
-pdo_sqlsrv
-pgsql
-Phar
-posix
-random
-readline
-redis
-Reflection
-session
-shmop
-SimpleXML
-snmp
-soap
-sockets
-sodium
-SPL
-sqlite3
-sqlsrv
-standard
-sysvmsg
-sysvsem
-sysvshm
-tidy
-tokenizer
-xdebug
-xml
-xmlreader
-xmlwriter
-xsl
-yaml
-Zend OPcache
-zip
-zlib
-zmq
+amqp (shared)
+apcu (shared)
+ast (shared)
+bcmath (shared)
+bz2 (shared)
+calendar (shared)
+Core (builtin)
+ctype (shared)
+curl (shared)
+date (builtin)
+dba (shared)
+dom (shared)
+ds (shared)
+enchant (shared)
+exif (shared)
+FFI (shared)
+fileinfo (shared)
+filter (builtin)
+ftp (shared)
+gd (shared)
+gettext (shared)
+gmp (shared)
+hash (builtin)
+iconv (shared)
+igbinary (shared)
+imagick (shared)
+imap (shared)
+intl (shared)
+json (builtin)
+ldap (shared)
+libxml (builtin)
+mbstring (shared)
+memcache (shared)
+memcached (shared)
+mongodb (shared)
+msgpack (shared)
+mysqli (shared)
+mysqlnd (shared)
+odbc (shared)
+openssl (builtin)
+pcntl (builtin)
+pcre (builtin)
+PDO (shared)
+pdo_dblib (shared)
+PDO_Firebird (shared)
+pdo_mysql (shared)
+PDO_ODBC (shared)
+pdo_pgsql (shared)
+pdo_sqlite (shared)
+pdo_sqlsrv (shared)
+pgsql (shared)
+Phar (builtin)
+posix (shared)
+random (builtin)
+readline (shared)
+redis (shared)
+Reflection (builtin)
+session (builtin)
+shmop (shared)
+SimpleXML (shared)
+snmp (shared)
+soap (shared)
+sockets (shared)
+sodium (builtin)
+SPL (builtin)
+sqlite3 (shared)
+sqlsrv (shared)
+standard (builtin)
+sysvmsg (shared)
+sysvsem (shared)
+sysvshm (shared)
+tidy (shared)
+tokenizer (shared)
+xdebug (shared)
+xml (shared)
+xmlreader (shared)
+xmlwriter (shared)
+xsl (shared)
+yaml (shared)
+Zend OPcache (shared)
+zip (shared)
+zlib (builtin)
+zmq (shared)
 
 [Zend Modules]
-Xdebug
-Zend OPcache
+Xdebug (shared)
+Zend OPcache (shared)
 
 ```
 
