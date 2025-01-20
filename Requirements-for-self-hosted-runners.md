@@ -6,7 +6,7 @@ To set up a self-hosted runner for setup-php, make sure the following requiremen
 
 ## Linux/WSL
 
-- `Ubuntu 20.04 (focal)` and `Ubuntu 18.04 (bionic)` are supported.
+- `Ubuntu 20.04 (focal)` and `above` are supported.
 
 - The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
