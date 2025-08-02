@@ -1403,14 +1403,14 @@ xmlreader (shared)
 xmlwriter (shared)
 xsl (shared)
 yaml (shared)
-Zend OPcache (shared)
+Zend OPcache (builtin)
 zip (shared)
 zlib (builtin)
 zmq (shared)
 
 [Zend Modules]
 Xdebug (shared)
-Zend OPcache (shared)
+Zend OPcache (builtin)
 
 ```
 

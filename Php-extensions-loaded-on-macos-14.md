@@ -1028,7 +1028,6 @@ Reflection (builtin)
 session (builtin)
 shmop (builtin)
 SimpleXML (builtin)
-snmp (builtin)
 soap (builtin)
 sockets (builtin)
 sodium (builtin)
@@ -1119,12 +1118,12 @@ xml (builtin)
 xmlreader (builtin)
 xmlwriter (builtin)
 xsl (builtin)
-Zend OPcache (shared)
+Zend OPcache (builtin)
 zip (builtin)
 zlib (builtin)
 
 [Zend Modules]
-Zend OPcache (shared)
+Zend OPcache (builtin)
 
 ```
 

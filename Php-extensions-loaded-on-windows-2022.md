@@ -629,11 +629,11 @@ uri (builtin)
 xml (builtin)
 xmlreader (builtin)
 xmlwriter (builtin)
-Zend OPcache (shared)
+Zend OPcache (builtin)
 zlib (builtin)
 
 [Zend Modules]
-Zend OPcache (shared)
+Zend OPcache (builtin)
 
 ```
 
