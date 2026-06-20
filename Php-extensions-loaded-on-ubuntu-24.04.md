@@ -1323,6 +1323,7 @@ Zend OPcache (shared)
 
 ```
 [PHP Modules]
+amqp (shared)
 apcu (shared)
 ast (shared)
 bcmath (shared)
@@ -1418,6 +1419,7 @@ Zend OPcache (builtin)
 
 ```
 [PHP Modules]
+amqp (shared)
 apcu (shared)
 ast (shared)
 bcmath (shared)
