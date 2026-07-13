@@ -6,7 +6,7 @@ To set up a self-hosted runner for setup-php, make sure the following requiremen
 
 ## Linux/WSL
 
-- `Ubuntu 20.04 (focal)` and `above` are supported.
+- `Ubuntu 22.04 (jammy)` and `above` are supported.
 
 - The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
@@ -27,7 +27,7 @@ Connect your Windows docker service to a `WSL 1` distro using this [guide](https
 
 ## Windows
 
-- `Windows 7` and above are supported.
+- `Windows 10` and above are supported.
 - The runner needs a user account that has Administrative privileges.
 ```pwsh
 # Check that it lists Administrators in Local Group Memberships
@@ -52,7 +52,7 @@ choco install -y --force 7zip.install
 
 ## MacOS
 
-- `MacOS Big Sur 12.x` and above are supported. Both Intel and ARM64 `macOS` are supported.
+- `MacOS Sonoma 14.x` and above are supported. Both Intel and ARM64 `macOS` are supported.
 - The runner needs a user account having password-less sudo access, otherwise, you would have to enter the password on each workflow run.
 
  - Run `visudo`
