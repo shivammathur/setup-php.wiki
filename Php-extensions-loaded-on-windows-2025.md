@@ -680,3 +680,46 @@ Zend OPcache (builtin)
 
 ```
 
+## PHP 8.7
+
+```
+[PHP Modules]
+bcmath (builtin)
+calendar (builtin)
+Core (builtin)
+ctype (builtin)
+curl (shared)
+date (builtin)
+dom (builtin)
+filter (builtin)
+hash (builtin)
+iconv (builtin)
+json (builtin)
+lexbor (builtin)
+libxml (builtin)
+mbstring (shared)
+mysqlnd (builtin)
+openssl (shared)
+pcre (builtin)
+PDO (builtin)
+Phar (builtin)
+random (builtin)
+readline (builtin)
+Reflection (builtin)
+session (builtin)
+SimpleXML (builtin)
+SPL (builtin)
+standard (builtin)
+tokenizer (builtin)
+uri (builtin)
+xml (builtin)
+xmlreader (builtin)
+xmlwriter (builtin)
+Zend OPcache (builtin)
+zlib (builtin)
+
+[Zend Modules]
+Zend OPcache (builtin)
+
+```
+
